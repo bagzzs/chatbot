@@ -13,7 +13,7 @@ def setup_ui():
     st.markdown("""
         <style>
         /* Sembunyikan Header Streamlit */
-        header {visibility: hidden;}
+        /* header {visibility: hidden;} */
         #MainMenu {visibility: hidden;}
         footer {visibility: hidden;}
 

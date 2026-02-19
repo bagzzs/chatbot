@@ -5,7 +5,7 @@ from langchain_core.messages import HumanMessage, AIMessage
 # ==========================================
 # 🔑 TANAM API KEY DI SINI BIAR GAK RIBET
 # ==========================================
-MY_SECRET_API_KEY = "MASUKKAN_API_KEY_KAMU_DISINI" 
+MY_SECRET_API_KEY = "AIzaSyAFywdiRdSUECaxjefvelGkhX6JqBKbkcI" 
 
 def setup_ui():
     st.set_page_config(page_title="Bagas AI", page_icon="🚀", layout="wide")
